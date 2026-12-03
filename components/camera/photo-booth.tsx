@@ -5,8 +5,15 @@ import { FilterSidebar } from "./filter-sidebar";
 import { CameraStage } from "./camera-stage";
 import { PrintSlotSidebar } from "./print-slot-sidebar";
 
-export function PhotoBooth() {
-  const booth = usePhotoBooth();
+type BoothController = ReturnType<typeof usePhotoBooth>;
+
+export function PhotoBooth({
+  boothOverride,
+}: {
+  boothOverride?: BoothController;
+}) {
+  const defaultBooth = usePhotoBooth();
+  const booth = boothOverride ?? defaultBooth;
 
   return (
     <div className="mx-auto grid max-w-7xl gap-4 px-4 py-4 lg:grid-cols-[230px_1fr_360px] lg:items-start">

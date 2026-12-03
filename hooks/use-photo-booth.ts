@@ -468,6 +468,7 @@ export function usePhotoBooth() {
     penSize,
     setPenSize,
     slots,
+    setSlots,
     validPhotos,
     filledCount,
     nextEmptyIndex,
