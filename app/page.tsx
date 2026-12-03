@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { Users } from "lucide-react";
 import { PhotoBooth } from "@/components/camera/photo-booth";
 
 export default function HomePage() {
@@ -14,7 +16,6 @@ export default function HomePage() {
               <h1 className="font-pixel text-xl font-bold tracking-tight text-zinc-950 sm:text-2xl">
                 SNAPBOOTH.EXE
               </h1>
-
             </div>
           </div>
 
@@ -22,9 +23,13 @@ export default function HomePage() {
             <span className="brutal-btn bg-[#a3e635] px-2.5 py-1 font-pixel text-[11px] font-bold uppercase">
               ● LIVE CAM
             </span>
-            <span className="brutal-btn bg-white px-2.5 py-1 font-pixel text-[11px] font-bold uppercase">
-              FREE PLAY
-            </span>
+            <Link
+              href="/remote"
+              className="brutal-btn flex items-center gap-1.5 bg-[#38bdf8] px-3 py-1 font-pixel text-[11px] font-bold uppercase text-zinc-950 transition hover:bg-[#7dd3fc]"
+            >
+              <Users className="h-3.5 w-3.5" />
+              2P REMOTE
+            </Link>
           </div>
         </div>
       </header>
